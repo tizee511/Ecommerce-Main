@@ -17,13 +17,13 @@ class GeneralSettingsTableSeeder extends Seeder
         DB::table('general_settings')->insert([
             'site_name' => 'متجر لياقتي',
             'layout' => 'تصميم 1',
-            'contact_email' => 'hamzanasr2003.com',
-            'contact_phone' => '774204379',
-            'contact_address' => 'الرياض، السعودية',
+            'contact_email' => 'Eng.Nashwanqiad@gmail.com',
+            'contact_phone' => '783492285',
+            'contact_address' => 'اليمن - صنعاء - شارع الزبيري',
             'map' => 'https://www.google.com/maps/embed?pb=...', // رابط خريطة Google Maps
-            'currency_name' => 'ريال سعودي',
-            'currency_icon' => 'ر.س',
-            'time_zone' => 'Asia/Riyadh',
+            'currency_name' => 'ريال يمني',
+            'currency_icon' => 'ر.ي',
+            'time_zone' => 'Asia/Sana\'a',
             'created_at' => now(),
             'updated_at' => now(),
         ]);

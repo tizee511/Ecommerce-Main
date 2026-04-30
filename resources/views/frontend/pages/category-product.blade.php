@@ -46,7 +46,6 @@
         <section id="wsus__product_page">
             <div class="container">
                 <div class="row">
-
                     <div class="col-xl-12">
                         <div class="wsus__pro_page_bammer vendor_det_banner">
                             <img src="{{ asset('frontend/images/vendor_details_banner.jpg') }}" alt="banner"
@@ -55,8 +54,8 @@
                                 <div class="wsus__vendor_text_center">
                                     <h4>{{$settings->site_name}}</h4>
     
-                                    <a href="callto:0123456789"><i class="far fa-phone-alt"></i>{{$settings->contact_phone}}</a>
-                                    <a href="mailto:example@example.com"><i class="far fa-envelope"></i> {{$settings->contact_email}}</a>
+                                    <a href="callto:0123456789"><i class="fa fa-phone-alt"></i>{{$settings->contact_phone}}</a>
+                                    <a href="mailto:example@example.com"><i class="fa fa-envelope"></i> {{$settings->contact_email}}</a>
                                     <p class="wsus__vendor_location"><i class="fal fa-map-marker-alt"></i> {{$settings->contact_address}}</p>
     
                                     <ul class="d-flex">
@@ -129,7 +128,7 @@
                                                                 data-bs-target="#product-{{ $product->id }}"><i
                                                                     class="far fa-eye"></i></a></li>
                                                         <li><a href="#" class="add_to_wishlist"
-                                                                data-id="{{ $product->id }}"><i class="far fa-heart"></i></a>
+                                                                data-id="{{ $product->id }}"><i class="fa fa-heart"></i></a>
                                                         </li>
                                                        
                                                     </ul>
@@ -274,7 +273,7 @@
                                                                     السلة</button>
                                                             </form>
                                                             <li><a href="#"><i class="far fa-heart"></i></a></li>
-                                                            <li><a href="#"><i class="far fa-random"></i></a>
+                                                            <li><a href="#"><i class="fa fa-random"></i></a>
                                                         </ul>
     
                                                     </div>
@@ -431,7 +430,8 @@
                                                 <li><button type="submit" class="add_cart" href="#">أضف إلى
                                                         السلة</button></li>
                                                 <li><a href="#" class="add_to_wishlist"
-                                                        data-id="{{ $product->id }}"><i class="fal fa-heart"></i></a>
+                                                
+                                                        data-id="{{ $product->id }}"><i class="far fa-heart"></i></a>
                                                 </li>
                                                 <li><a href="#"><i class="far fa-random"></i></a></li>
                                             </ul>

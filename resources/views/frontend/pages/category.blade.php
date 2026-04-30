@@ -47,8 +47,8 @@
                                     <div class="wsus__vendor_text_center"> <!-- نفس الفئة المستخدمة في صفحة البائعين -->
                                         <h4>{{ $category->name }}</h4>
                                         <!-- يمكنك إضافة تفاصيل إضافية هنا إذا كانت متوفرة في جدول الأقسام -->
-                                        <a href="javascript:;"><i class="far fa-phone-alt"></i>{{$settings->contact_phone}}</a>
-                                        <a href="javascript:;"><i class="fal fa-envelope"></i>{{ $settings->contact_email }}</a>
+                                        <a href="javascript:;"><i class="fa fa-phone-alt"></i>{{$settings->contact_phone}}</a>
+                                        <a href="javascript:;"><i class="fa fa-envelope"></i>{{ $settings->contact_email }}</a>
                                         <a href="{{ route('category.products', $category->id) }}" class="common_btn">تصفح القسم</a>
                                     </div>
                                 </div>

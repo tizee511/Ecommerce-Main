@@ -2,11 +2,11 @@
     <div class="container">
         <div class="row">
             <div class="col-2 col-md-1 d-lg-none">
-                <div class="wsus__mobile_menu_area">
-                    <span class="wsus__mobile_menu_icon"><i class="fal fa-bars"></i></span>
+                <div class="col-2 d-lg-none text-start">
+                    <span class="wsus__mobile_menu_icon fs-4"><i class="fal fa-bars"></i></span>
                 </div>
             </div>
-            <div class="col-xl-2 col-7 col-md-8 col-lg-2">
+            <div class="col-xl-2 col-9 col-md-8 col-lg-4">
                 <div class="wsus_logo_area">
                     <a class="wsus__header_logo" href="{{url('/')}}">
                         <img src="{{asset('uploads\media_645627dd34272.png')}}" alt="logo" class="img-fluid w-100">
@@ -17,7 +17,7 @@
                 <div class="wsus__search">
                     <form action="{{route('products.index')}}">
                         <input type="text" placeholder="بحث..." name="search" value="{{request()->search}}">
-                        <button type="submit"><i class="fa fa-search"></i></button>
+                        <button style=" left:2px;" type="submit"><i class="fa fa-search"></i></button>
                     </form>
                 </div>
             </div>
@@ -34,21 +34,21 @@
                     </div>
                     
                     <ul class="wsus__icon_area">
-                        <li><a href="{{route('user.wishlist.index')}}"><i class="fal fa-heart"></i><span id="wishlist_count">
+                        <li><a href="{{route('user.wishlist.index')}}"><i class="far fa-heart"></i><span id="wishlist_count">
                             @if (auth()->check())
                             {{\App\Models\Wishlist::where('user_id', auth()->user()->id)->count()}}
                             @else
                             0
                             @endif
                         </span></a></li>
-                        <li><a class="wsus__cart_icon" href="#"><i class="fal fa-shopping-bag"></i><span id="cart-count">{{Cart::getContent()->count()}}</span></a></li>
+                        <li><a class="wsus__cart_icon" href="#"><i class="fa fa-shopping-bag"></i><span id="cart-count">{{Cart::getContent()->count()}}</span></a></li>
                     </ul>
                 </div>
             </div>
         </div>
     </div>
     <div class="wsus__mini_cart">
-        <h4>عربة التسوق <span class="wsus_close_mini_cart"><i class="far fa-times"></i></span></h4>
+        <h4>عربة التسوق <span class="wsus_close_mini_cart"><i class="fa fa-times"></i></span></h4>
         <ul class="mini_cart_wrapper">
             @foreach (Cart::getContent() as $sidebarProduct)
                 <li id="mini_cart_{{$sidebarProduct->id}}">
@@ -82,3 +82,5 @@
     </div>
 </header>
 
+
+ 
